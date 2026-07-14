@@ -1,0 +1,19 @@
+{
+  "name": "get-and-install-msix",
+  "description": "Download and install msix/msixbundle",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^26.1.1",
+    "@biomejs/biome": "^2.5.3"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
