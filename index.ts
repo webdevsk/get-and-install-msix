@@ -65,10 +65,7 @@ function parseArgs(argv: string[]): CliArgs {
 				args.outputPath = argv[++i] ?? DEFAULTS.outputPath
 				break
 			case "--processName":
-				args.processName =
-					(argv[++i] ?? DEFAULTS.productId === "9nksqgp7f2nh")
-						? "WhatsApp.Root"
-						: ""
+				args.processName = argv[++i] ?? ""
 				break
 			case "--no-admin":
 				args.requireAdmin = false
@@ -83,6 +80,9 @@ function parseArgs(argv: string[]): CliArgs {
 					`\x1b[33m[WARN]\x1b[0m Unrecognized argument "${key}" — ignoring`
 				)
 		}
+	}
+	if (args.productId === DEFAULTS.productId && !args.processName) {
+		args.processName = "WhatsApp.Root"
 	}
 	return args
 }

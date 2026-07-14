@@ -67,7 +67,7 @@ bun run get-and-install-msix.ts --help
 | `--appName <pattern>` | Substring the package filename must contain | `WhatsAppDesktop` |
 | `--arch <list>` | Comma-separated architectures to accept | `neutral,x64,arm64` |
 | `--out <path>` | Directory to save the downloaded bundle | `./downloads` |
-| `--processName <list>` | Comma-separated process name(s) to close before install | `WhatsApp.Root` |
+| `--processName <list>` | Comma-separated process name(s) to close before install | "" |
 | `--no-admin` | Skip the elevation hint for the install step | off |
 | `-h`, `--help` | Show usage help | — |
 
